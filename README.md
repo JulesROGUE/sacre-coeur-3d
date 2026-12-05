@@ -82,19 +82,25 @@ L'ensemble tient en une trentaine de draw calls. Les sources donnent 85 × 35 m 
 
 Téléchargez la dernière version sur la page [Releases](https://github.com/JulesROGUE/sacre-coeur-3d/releases/latest).
 
-**Windows** — prenez l'exécutable portable (fichier qui se termine par `-portable.exe`) : aucun installateur, un double-clic suffit.
+| Système | Fichier |
+|---|---|
+| Windows 10 / 11 | `Sacre-Coeur.3D-1.0.0-portable.exe` — exécutable portable, aucun installateur |
+| Linux (toutes distributions) | `Sacre-Coeur.3D-1.0.0-linux-x86_64.AppImage` |
+| Debian, Ubuntu et dérivées | `Sacre-Coeur.3D-1.0.0-linux-amd64.deb` |
+
+**Windows** — téléchargez l'exécutable portable et double-cliquez dessus : il n'y a rien à installer.
 
 > L'exécutable n'est pas signé : Windows SmartScreen peut afficher « Windows a protégé votre ordinateur ». Cliquez sur **Informations complémentaires** puis **Exécuter quand même**.
 
-**Linux** — deux formats :
+**Linux**
 
 ```bash
-# AppImage (toutes distributions)
-chmod +x Sacre*.AppImage
-./Sacre*.AppImage
+# AppImage
+chmod +x Sacre-Coeur.3D-1.0.0-linux-x86_64.AppImage
+./Sacre-Coeur.3D-1.0.0-linux-x86_64.AppImage
 
-# .deb (Debian, Ubuntu…)
-sudo apt install ./sacre-coeur-3d_*.deb
+# .deb
+sudo apt install ./Sacre-Coeur.3D-1.0.0-linux-amd64.deb
 ```
 
 ## Développement
@@ -133,6 +139,6 @@ src/
 
 ## Licence
 
-Code sous licence [MIT](LICENSE) © Jules ROGUE. Police Roboto sous licence SIL Open Font License.
+Code sous licence MIT © Jules ROGUE. Police Roboto sous licence SIL Open Font License.
 
 Il s'agit d'une **reproduction stylisée et non officielle**, réalisée à des fins pédagogiques, sans lien avec la basilique du Sacré-Cœur ni avec son gestionnaire. L'édifice (Paul Abadie, 1875–1914) appartient au domaine public.
